@@ -1,0 +1,20 @@
+[project]
+name = 'AlphaMap'
+version = "0.1.0"
+authors = [
+    {name = 'Zhao Yu'},
+]
+description = 'AlphaMap is a tool for visualizing and analyzing mass spectrometry data, providing insights into peptide and protein identification and quantification.'
+readme = "README.md"
+dependencies = [
+    "matplotlib",
+    'geopandas',
+    'cartopy',
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
